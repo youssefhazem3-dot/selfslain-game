@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="104" viewBox="0 0 460 104" role="img" aria-label="Download Selfslain for Windows">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3201c"/><stop offset="1" stop-color="#5c0d0d"/></linearGradient></defs>
+  <rect x="3" y="3" width="454" height="98" rx="10" fill="url(#g)" stroke="#d8c08a" stroke-width="3"/>
+  <path d="M58 26v32M43 45l15 16 15-16M36 76h44" fill="none" stroke="#f3e6c4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="108" y="50" font-family="Palatino Linotype, Book Antiqua, Georgia, serif" font-size="32" font-weight="bold" fill="#f3e6c4">Download Selfslain</text>
+  <text x="109" y="78" font-family="Palatino Linotype, Book Antiqua, Georgia, serif" font-size="19" fill="#e2cfa0">Latest version, for Windows</text>
+</svg>
